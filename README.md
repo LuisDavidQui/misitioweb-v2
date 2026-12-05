@@ -23,3 +23,8 @@ Esta copia se publica en GitHub Pages como entorno de revisión. No reemplaza el
 
 - Sesión 4: portafolio destacado en Investigación.
 - Ver `docs/notas-sesion-4.md`.
+
+## Estado
+
+- Sesión 5: primera entrada del blog publicada.
+- Ver `docs/notas-sesion-5.md`.

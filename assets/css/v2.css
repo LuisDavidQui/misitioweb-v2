@@ -666,3 +666,76 @@
     grid-column: auto;
   }
 }
+
+/* Entrada del blog */
+.v2-page-head--article h1 {
+  max-width: 18ch;
+}
+
+.v2-article-meta {
+  margin-top: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-mute);
+}
+
+.v2-article {
+  max-width: 760px;
+}
+
+.v2-article .prose {
+  font-size: 1.04rem;
+}
+
+.v2-article .prose h2 {
+  margin-top: 2.4rem;
+}
+
+.v2-article .prose h3 {
+  margin-top: 1.8rem;
+}
+
+.v2-article .prose p,
+.v2-article .prose li {
+  line-height: 1.75;
+}
+
+.v2-callout {
+  margin: 1.6rem 0;
+  padding: 1rem 1.2rem;
+  background: var(--surface-2);
+  border-left: 3px solid var(--bh-yellow);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.v2-callout p {
+  margin: 0;
+}
+
+.v2-sources {
+  margin-top: 2.6rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+}
+
+.v2-sources ol {
+  padding-left: 1.2rem;
+}
+
+.v2-sources li {
+  margin-bottom: 0.7rem;
+  font-size: 0.9rem;
+  color: var(--text-soft);
+}
+
+.v2-sources a {
+  overflow-wrap: anywhere;
+}
+
+.v2-article-note {
+  margin-top: 1.6rem;
+  font-size: 0.86rem;
+  color: var(--text-mute);
+}
