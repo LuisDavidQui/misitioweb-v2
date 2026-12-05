@@ -13,3 +13,8 @@ Esta copia se publica en GitHub Pages como entorno de revisión. No reemplaza el
 - Sesión 1: base publicada y auditada.
 - Sesión 2: nueva portada, menú y blog inicial.
 - Ver `docs/notas-sesion-2.md`.
+
+## Estado
+
+- Sesión 3: Docencia reordenada y selector de herramientas.
+- Ver `docs/notas-sesion-3.md`.

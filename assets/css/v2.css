@@ -458,3 +458,146 @@
     display: none;
   }
 }
+
+/* Ruta de cursos y banda de laboratorio */
+.v2-route {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.7rem 1.4rem;
+  margin: 0 0 1.4rem;
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.v2-route__item {
+  display: flex;
+  flex: 1 1 190px;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+}
+
+.v2-route__item span {
+  display: inline;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  color: var(--text-mute);
+}
+
+.v2-route__item strong {
+  display: inline;
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  color: var(--brand);
+}
+
+.v2-route__item p {
+  display: inline;
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-soft);
+}
+
+.v2-route__item p::before {
+  content: "· ";
+}
+
+.v2-route__arrow {
+  display: none;
+}
+
+.v2-lab-strip {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) auto;
+  gap: 1.2rem;
+  align-items: center;
+  margin-top: 1.5rem;
+  padding: 1.3rem 1.5rem;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.v2-lab-strip h3 {
+  margin-bottom: 0.3rem;
+}
+
+.v2-lab-strip p {
+  margin-bottom: 0;
+  color: var(--text-soft);
+  font-size: 0.94rem;
+}
+
+.v2-lab-strip__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: flex-end;
+}
+
+@media (max-width: 860px) {
+  .v2-lab-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .v2-lab-strip__actions {
+    justify-content: flex-start;
+  }
+}
+
+/* Selector rápido de herramientas */
+.v2-tool-picker {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+  margin: 0 0 2rem;
+}
+
+.v2-tool-picker a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.9rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-decoration: none;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.v2-tool-picker a:hover {
+  border-color: var(--brand);
+  transform: translateY(-1px);
+}
+
+.v2-tool-picker span {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-mute);
+}
+
+.v2-tool-picker strong {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  color: var(--brand);
+}
+
+.v2-tool-picker small {
+  font-size: 0.8rem;
+  color: var(--text-soft);
+}
+
+@media (max-width: 620px) {
+  .v2-tool-picker {
+    grid-template-columns: 1fr;
+  }
+}

@@ -12,6 +12,7 @@
   <link rel="manifest" href="site.webmanifest">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/css/styles.css?v=23">
+  <link rel="stylesheet" href="assets/css/v2.css?v=5">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CO">
   <meta property="og:site_name" content="Hidráulica digital">
@@ -100,40 +101,16 @@
 <section class="section">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">Simulación</p>
-      <h2>DualSPHysics en el aula</h2>
-      <p class="lead">Dos extractos de dinámica de fluidos computacional, en reproducción continua y sin audio, para ver el movimiento del agua y la presión dentro de un dominio.</p>
-    </div>
-
-    <div class="video-pair">
-      <figure class="video-card">
-        <video controls autoplay muted loop playsinline preload="metadata" width="1200" height="600"
-               poster="assets/img/docencia-video-meandro-poster.jpg"
-               aria-label="Simulación de un meandro en DualSPHysics">
-          <source src="assets/video/docencia-meandro.mp4" type="video/mp4">
-          Tu navegador no puede reproducir este video.
-        </video>
-        <figcaption><strong>Meandro.</strong> Evolución del flujo y las partículas en un cauce sinuoso.</figcaption>
-      </figure>
-
-      <figure class="video-card">
-        <video controls autoplay muted loop playsinline preload="metadata" width="1200" height="600"
-               poster="assets/img/docencia-video-presion-poster.jpg"
-               aria-label="Simulación de presión en una tubería en DualSPHysics">
-          <source src="assets/video/docencia-presion.mp4" type="video/mp4">
-          Tu navegador no puede reproducir este video.
-        </video>
-        <figcaption><strong>Presión.</strong> Propagación de una onda de presión en una conducción.</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="section-head">
       <p class="eyebrow">Cursos</p>
       <h2>Qué enseño</h2>
+    </div>
+
+    <div class="v2-route" aria-label="Ruta de cursos">
+      <div class="v2-route__item"><span>01</span><strong>Fenómeno</strong><p>Física de fluidos</p></div>
+      <div class="v2-route__arrow" aria-hidden="true">→</div>
+      <div class="v2-route__item"><span>02</span><strong>Sistema</strong><p>Hidráulica</p></div>
+      <div class="v2-route__arrow" aria-hidden="true">→</div>
+      <div class="v2-route__item"><span>03</span><strong>Medición</strong><p>Laboratorio</p></div>
     </div>
 
     <div class="grid grid--3">
@@ -144,7 +121,7 @@
         <ul class="chips" aria-label="Conceptos de Física de fluidos">
           <li>Viscosidad</li><li>Presión</li><li>Bernoulli</li><li>Reynolds</li><li>Cantidad de movimiento</li>
         </ul>
-        <a class="card__link" href="cursos/mecanica-de-fluidos.html" target="_blank" rel="noopener" title="Texto guía interactivo de Mecánica de Fluidos">Materiales del curso</a>
+        <a class="card__link" href="cursos/mecanica-de-fluidos.html" target="_blank" rel="noopener" title="Texto guía interactivo de Mecánica de Fluidos">Apuntes del curso</a>
       </article>
 
       <article class="card course-card" id="hidraulica">
@@ -172,6 +149,51 @@
     </div>
     <p class="small muted mt-2">Docencia universitaria en la Universidad del Cauca, en cursos de física de fluidos, hidráulica y sus laboratorios.</p>
     <p class="small muted mt-2">También participo en un seminario de investigación en estructuras e hidráulica, donde desarrollamos herramientas creadas con inteligencia artificial para entender la dinámica de fluidos y la hidráulica. <a href="hidraulica-digital.html">Ver cómo trabajo</a>.</p>
+  
+
+    <div class="v2-lab-strip">
+      <div>
+        <p class="v2-kicker">Laboratorio</p>
+        <h3>La práctica empieza con una guía clara.</h3>
+        <p>Guías, simuladores y recursos para medir, registrar datos y contrastar la teoría con el montaje.</p>
+      </div>
+      <div class="v2-lab-strip__actions">
+        <a class="btn btn--primary" href="plantillas/laboratorio/">Abrir plataforma</a>
+        <a class="btn btn--ghost" href="recursos.html">Ver recursos</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Simulación</p>
+      <h2>DualSPHysics en el aula</h2>
+      <p class="lead">Dos extractos de dinámica de fluidos computacional, en reproducción continua y sin audio, para ver el movimiento del agua y la presión dentro de un dominio.</p>
+    </div>
+
+    <div class="video-pair">
+      <figure class="video-card">
+        <video controls autoplay muted loop playsinline preload="metadata" width="1200" height="600"
+               poster="assets/img/docencia-video-meandro-poster.jpg"
+               aria-label="Simulación de un meandro en DualSPHysics">
+          <source src="assets/video/docencia-meandro.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+        <figcaption><strong>Meandro.</strong> Evolución del flujo y las partículas en un cauce sinuoso.</figcaption>
+      </figure>
+
+      <figure class="video-card">
+        <video controls autoplay muted loop playsinline preload="metadata" width="1200" height="600"
+               poster="assets/img/docencia-video-presion-poster.jpg"
+               aria-label="Simulación de presión en una tubería en DualSPHysics">
+          <source src="assets/video/docencia-presion.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+        <figcaption><strong>Presión.</strong> Propagación de una onda de presión en una conducción.</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 

@@ -12,6 +12,7 @@
   <link rel="manifest" href="site.webmanifest">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/css/styles.css?v=23">
+  <link rel="stylesheet" href="assets/css/v2.css?v=5">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CO">
   <meta property="og:site_name" content="Hidráulica digital">
@@ -193,7 +194,11 @@
       <h2>Herramientas propias</h2>
       <p class="lead">Programas y calculadoras que uso en clase y en el trabajo aplicado. Cada uno se publica con su propósito, sus requisitos y un ejemplo de uso.</p>
     </div>
-    <div class="split">
+    <div class="v2-tool-picker" aria-label="Elegir herramienta">
+      <a href="#canales"><span>Herramienta 01</span><strong>Canales</strong><small>Cálculo, diseño y perfiles de flujo.</small></a>
+      <a href="#fgv"><span>Herramienta 02</span><strong>Perfiles FGV</strong><small>Diagnóstico y sección longitudinal.</small></a>
+    </div>
+    <div class="split" id="canales">
       <div class="prose">
         <p class="eyebrow">Herramienta 01</p>
         <h3>Cálculo y simulación de canales</h3>
@@ -250,7 +255,7 @@
       </figure>
     </div>
 
-    <div class="split" style="margin-top:2.5rem">
+    <div class="split" id="fgv" style="margin-top:2.5rem">
       <figure class="figure figure--sim">
         <img src="assets/img/fgv-simulador.jpg" alt="Captura del simulador de perfiles FGV: matriz de perfiles, parámetros del canal y gráfica del perfil M1." width="1280" height="800" loading="lazy">
         <figcaption>Vista del simulador. Incluye la matriz de perfiles, los parámetros del canal y la gráfica del perfil M1.</figcaption>
