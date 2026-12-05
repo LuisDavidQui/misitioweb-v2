@@ -228,9 +228,9 @@
 
 .v2-context__media {
   display: grid;
-  grid-template-columns: 1.3fr 0.7fr;
+  grid-template-columns: 1fr 1fr;
   gap: 0.7rem;
-  align-items: end;
+  align-items: start;
 }
 
 .v2-context__media figure {
@@ -245,12 +245,9 @@
   border-radius: 2px;
 }
 
-.v2-context__media figure:first-child img {
+.v2-context__media img {
   aspect-ratio: 4 / 3;
-}
-
-.v2-context__media figure:last-child img {
-  aspect-ratio: 3 / 4;
+  max-height: 360px;
 }
 
 .v2-context figcaption {
