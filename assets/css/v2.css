@@ -785,15 +785,15 @@
    ========================================================================== */
 
 body[data-ambient] {
-  --glass: color-mix(in srgb, var(--surface) 66%, transparent);
-  --glass-soft: color-mix(in srgb, var(--surface-2) 58%, transparent);
+  --glass: color-mix(in srgb, var(--surface) 23%, transparent);
+  --glass-soft: color-mix(in srgb, var(--surface-2) 23%, transparent);
   --glass-border: color-mix(in srgb, var(--line) 72%, transparent);
   --glass-blur: 12px;
 }
 
 [data-theme="dark"] body[data-ambient] {
-  --glass: color-mix(in srgb, var(--surface) 58%, transparent);
-  --glass-soft: color-mix(in srgb, var(--surface-2) 52%, transparent);
+  --glass: color-mix(in srgb, var(--surface) 23%, transparent);
+  --glass-soft: color-mix(in srgb, var(--surface-2) 23%, transparent);
   --glass-border: color-mix(in srgb, var(--line) 68%, transparent);
 }
 
@@ -924,4 +924,29 @@ body[data-ambient] .course-band {
 body[data-ambient] .v2-project,
 body[data-ambient] .research-areas .card {
   background: color-mix(in srgb, var(--surface) 23%, transparent);
+}
+
+/* Cobertura completa: cualquier contenedor con superficie propia en las páginas ambientales. */
+body[data-ambient] .empty-state,
+body[data-ambient] .mosaic__thumb,
+body[data-ambient] .research-gallery__grid figure,
+body[data-ambient] .teaching-hero,
+body[data-ambient] .teaching-gallery figure,
+body[data-ambient] .curso-mosaic__arrow,
+body[data-ambient] .curso-mosaic__thumb,
+body[data-ambient] .v2-project__media {
+  background: var(--glass);
+  border-color: var(--glass-border);
+}
+
+body[data-ambient] .chips li {
+  background: var(--glass);
+}
+
+body[data-ambient] .note {
+  background: color-mix(in srgb, var(--aqua-soft) 23%, transparent);
+}
+
+body[data-ambient] .note--warn {
+  background: color-mix(in srgb, var(--sand) 23%, transparent);
 }
