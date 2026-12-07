@@ -841,6 +841,12 @@ body[data-ambient] .note--warn {
   background: color-mix(in srgb, var(--sand) 18%, transparent);
 }
 
+body[data-ambient] .hero--v2 .hero__aside {
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius);
+}
+
 body[data-ambient] .v2-stat-band {
   background: transparent;
   border-color: var(--glass-border);
