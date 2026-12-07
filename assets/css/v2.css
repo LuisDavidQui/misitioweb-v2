@@ -877,3 +877,45 @@ body[data-ambient] .curso-mosaic__pause {
     --glass-soft: color-mix(in srgb, var(--surface-2) 70%, transparent);
   }
 }
+
+/* Nivel solicitado: 77% de transparencia (23% de opacidad). */
+body[data-ambient] .v2-door,
+body[data-ambient] .course-band__card,
+body[data-ambient] .v2-stat {
+  background: color-mix(in srgb, var(--surface) 23%, transparent);
+}
+
+body[data-ambient] .v2-door--accent {
+  background: linear-gradient(
+    160deg,
+    color-mix(in srgb, var(--bh-blue-deep) 23%, transparent),
+    color-mix(in srgb, #102a4c 23%, transparent)
+  );
+  border-color: color-mix(in srgb, var(--bh-blue) 42%, transparent);
+}
+
+[data-theme="light"] body[data-ambient] .v2-door--accent {
+  color: var(--text);
+}
+
+[data-theme="light"] body[data-ambient] .v2-door--accent h3 {
+  color: var(--text);
+}
+
+[data-theme="light"] body[data-ambient] .v2-door--accent p,
+[data-theme="light"] body[data-ambient] .v2-door--accent .v2-door__num {
+  color: var(--text-soft);
+}
+
+[data-theme="light"] body[data-ambient] .v2-door--accent .card__link {
+  color: var(--brand);
+}
+
+[data-theme="light"] body[data-ambient] .v2-door--accent .card__icon {
+  background: color-mix(in srgb, var(--brand) 12%, transparent);
+  color: var(--brand);
+}
+
+body[data-ambient] .course-band {
+  background: transparent;
+}
