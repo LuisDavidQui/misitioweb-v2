@@ -193,8 +193,8 @@
 
   function pointerGlow() {
     if (!pointer.active || reduce.matches) return;
-    glow(pointer.x, pointer.y, Math.min(width, height) * 0.34, colors.theme, colors.dark ? 0.18 : 0.1);
-    glow(pointer.x, pointer.y, Math.min(width, height) * 0.14, colors.accent, colors.dark ? 0.14 : 0.07);
+    glow(pointer.x, pointer.y, Math.min(width, height) * 0.34, colors.theme, colors.dark ? 0.20 : 0.16);
+    glow(pointer.x, pointer.y, Math.min(width, height) * 0.14, colors.accent, colors.dark ? 0.16 : 0.122);
   }
 
   function drawFlow() {
@@ -202,7 +202,7 @@
       var b = blobs[i];
       var x = (b.x + Math.sin(time * 0.00007 + b.phase) * 0.13) * width;
       var y = (b.y + Math.cos(time * 0.00005 + b.phase * 1.7) * 0.1) * height;
-      glow(x, y, b.r, b.color, colors.dark ? 0.16 : 0.095);
+      glow(x, y, b.r, b.color, colors.dark ? 0.18 : 0.16);
     }
     pointerGlow();
   }
@@ -213,14 +213,14 @@
     ctx.lineWidth = 1;
     for (var i = 0; i < 12; i++) {
       var radius = 55 + i * 38;
-      ctx.strokeStyle = rgba(i % 3 === 0 ? colors.accent : colors.ink, colors.dark ? 0.16 : 0.095);
+      ctx.strokeStyle = rgba(i % 3 === 0 ? colors.accent : colors.ink, colors.dark ? 0.18 : 0.16);
       ctx.beginPath();
       ctx.ellipse(cx, cy, radius, radius * 0.62, Math.sin(time * 0.0001) * 0.12, 0, Math.PI * 2);
       ctx.stroke();
     }
     if (pointer.active) {
       for (var p = 0; p < 3; p++) {
-        ctx.strokeStyle = rgba(colors.yellow, colors.dark ? 0.16 : 0.1);
+        ctx.strokeStyle = rgba(colors.yellow, colors.dark ? 0.16 : 0.12);
         ctx.beginPath();
         ctx.arc(pointer.x, pointer.y, 24 + p * 23, 0, Math.PI * 2);
         ctx.stroke();
@@ -247,8 +247,8 @@
           b.y += (dy / dist) * (150 - dist) * 0.018;
         }
       }
-      ctx.strokeStyle = rgba(i % 5 === 0 ? colors.accent : colors.theme, colors.dark ? 0.25 : 0.16);
-      ctx.fillStyle = rgba(colors.theme, colors.dark ? 0.045 : 0.025);
+      ctx.strokeStyle = rgba(i % 5 === 0 ? colors.accent : colors.theme, colors.dark ? 0.30 : 0.26);
+      ctx.fillStyle = rgba(colors.theme, colors.dark ? 0.060 : 0.050);
       ctx.beginPath();
       ctx.arc(x, b.y, b.r * b.depth, 0, Math.PI * 2);
       ctx.fill();
@@ -276,7 +276,7 @@
         if (x === 0) ctx.moveTo(x, y);
         else ctx.lineTo(x, y);
       }
-      ctx.strokeStyle = rgba(row % 3 === 1 ? colors.accent : colors.ink, colors.dark ? 0.22 : 0.15);
+      ctx.strokeStyle = rgba(row % 3 === 1 ? colors.accent : colors.ink, colors.dark ? 0.26 : 0.22);
       ctx.lineWidth = 1.4;
       ctx.stroke();
     }
@@ -296,7 +296,7 @@
         if (x === -20) ctx.moveTo(x, y);
         else ctx.lineTo(x, y);
       }
-      ctx.strokeStyle = rgba(colors.ink, colors.dark ? 0.16 : 0.11);
+      ctx.strokeStyle = rgba(colors.ink, colors.dark ? 0.20 : 0.17);
       ctx.lineWidth = 1.15;
       ctx.stroke();
     }
@@ -324,7 +324,7 @@
       if (p.y < -20) p.y = height + 20;
       if (p.y > height + 20) p.y = -20;
       var streak = 28 + p.speed * 24;
-      ctx.strokeStyle = rgba(i % 4 === 0 ? colors.accent : colors.ink, colors.dark ? 0.34 : 0.27);
+      ctx.strokeStyle = rgba(i % 4 === 0 ? colors.accent : colors.ink, colors.dark ? 0.38 : 0.36);
       ctx.lineWidth = 1.45;
       ctx.beginPath();
       ctx.moveTo(p.x - Math.cos(angle) * streak, p.y - Math.sin(angle) * streak);
@@ -332,7 +332,7 @@
       ctx.stroke();
 
       if (i % 5 === 0) {
-        ctx.fillStyle = rgba(colors.accent, colors.dark ? 0.35 : 0.25);
+        ctx.fillStyle = rgba(colors.accent, colors.dark ? 0.40 : 0.34);
         ctx.beginPath();
         ctx.arc(p.x, p.y, 1.5, 0, Math.PI * 2);
         ctx.fill();
@@ -360,8 +360,8 @@
       ctx.save();
       ctx.translate(c.x, c.y);
       ctx.rotate(c.angle);
-      ctx.strokeStyle = rgba(c.color, colors.dark ? 0.14 : 0.08);
-      ctx.fillStyle = rgba(c.color, colors.dark ? 0.025 : 0.015);
+      ctx.strokeStyle = rgba(c.color, colors.dark ? 0.20 : 0.16);
+      ctx.fillStyle = rgba(c.color, colors.dark ? 0.040 : 0.040);
       ctx.lineWidth = 1;
       ctx.beginPath();
       ctx.rect(-c.w / 2, -c.h / 2, c.w, c.h);
@@ -390,7 +390,7 @@
             radius += force * 1.7;
           }
         }
-        ctx.fillStyle = rgba(colors.ink, colors.dark ? 0.26 : 0.18);
+        ctx.fillStyle = rgba(colors.ink, colors.dark ? 0.32 : 0.28);
         ctx.beginPath();
         ctx.arc(px, py, radius, 0, Math.PI * 2);
         ctx.fill();
@@ -417,7 +417,7 @@
         rings.splice(i, 1);
         continue;
       }
-      ctx.strokeStyle = rgba(ring.color, ring.life * (colors.dark ? 0.28 : 0.16));
+      ctx.strokeStyle = rgba(ring.color, ring.life * (colors.dark ? 0.32 : 0.26));
       ctx.lineWidth = 1.3;
       ctx.beginPath();
       ctx.arc(ring.x, ring.y, ring.r, 0, Math.PI * 2);
@@ -438,7 +438,7 @@
         drop.x = rand(0, width);
         spawnRipple(drop.x, height * 0.82, colors.theme);
       }
-      ctx.strokeStyle = rgba(i % 5 === 0 ? colors.accent : colors.theme, colors.dark ? 0.2 : 0.12);
+      ctx.strokeStyle = rgba(i % 5 === 0 ? colors.accent : colors.theme, colors.dark ? 0.26 : 0.20);
       ctx.lineWidth = 1;
       ctx.beginPath();
       ctx.moveTo(drop.x, drop.y);
@@ -454,8 +454,8 @@
     var y1 = height * (0.2 + Math.cos(time * 0.00005) * 0.08);
     var x2 = width * (0.82 + Math.cos(time * 0.000045) * 0.07);
     var y2 = height * (0.78 + Math.sin(time * 0.000055) * 0.07);
-    glow(x1, y1, radius, colors.theme, colors.dark ? 0.09 : 0.045);
-    glow(x2, y2, radius * 0.82, colors.accent, colors.dark ? 0.07 : 0.032);
+    glow(x1, y1, radius, colors.theme, colors.dark ? 0.12 : 0.09);
+    glow(x2, y2, radius * 0.82, colors.accent, colors.dark ? 0.10 : 0.06);
   }
 
   function draw() {

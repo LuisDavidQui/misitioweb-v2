@@ -777,3 +777,97 @@
   line-height: 1.45;
   color: var(--text-mute);
 }
+
+/* ==========================================================================
+   Vidrio ambiental
+   Las cajas de las páginas principales dejan ver el fondo animado.
+   Se aplica solo a las páginas con data-ambient; no toca simuladores ni cursos.
+   ========================================================================== */
+
+body[data-ambient] {
+  --glass: color-mix(in srgb, var(--surface) 66%, transparent);
+  --glass-soft: color-mix(in srgb, var(--surface-2) 58%, transparent);
+  --glass-border: color-mix(in srgb, var(--line) 72%, transparent);
+  --glass-blur: 12px;
+}
+
+[data-theme="dark"] body[data-ambient] {
+  --glass: color-mix(in srgb, var(--surface) 58%, transparent);
+  --glass-soft: color-mix(in srgb, var(--surface-2) 52%, transparent);
+  --glass-border: color-mix(in srgb, var(--line) 68%, transparent);
+}
+
+body[data-ambient] .card,
+body[data-ambient] .hero__aside,
+body[data-ambient] .v2-door,
+body[data-ambient] .v2-feature,
+body[data-ambient] .v2-stat,
+body[data-ambient] .v2-blog,
+body[data-ambient] .v2-blog-card,
+body[data-ambient] .v2-lab-strip,
+body[data-ambient] .v2-tool-picker a,
+body[data-ambient] .v2-project,
+body[data-ambient] .v2-callout,
+body[data-ambient] .course-band__card,
+body[data-ambient] .research-gallery,
+body[data-ambient] .steps li,
+body[data-ambient] .video-card,
+body[data-ambient] .risk-card,
+body[data-ambient] .stat,
+body[data-ambient] .mosaic__pause,
+body[data-ambient] .curso-mosaic__pause {
+  background: var(--glass);
+  border-color: var(--glass-border);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.08);
+  backdrop-filter: blur(var(--glass-blur)) saturate(1.08);
+}
+
+body[data-ambient] .v2-door--accent,
+body[data-ambient] .card--accent {
+  background: linear-gradient(
+    155deg,
+    color-mix(in srgb, var(--bh-blue-deep) 88%, transparent),
+    color-mix(in srgb, #102a4c 72%, transparent)
+  );
+  border-color: color-mix(in srgb, var(--bh-blue) 35%, transparent);
+}
+
+body[data-ambient] .note {
+  background: color-mix(in srgb, var(--aqua-soft) 72%, transparent);
+  border-color: color-mix(in srgb, var(--aqua) 45%, transparent);
+}
+
+body[data-ambient] .note--warn {
+  background: color-mix(in srgb, var(--sand) 18%, transparent);
+}
+
+body[data-ambient] .v2-stat-band {
+  background: transparent;
+  border-color: var(--glass-border);
+}
+
+body[data-ambient] .course-band {
+  background: color-mix(in srgb, var(--bg-soft) 52%, transparent);
+}
+
+body[data-ambient] .profile-signoff {
+  background: transparent;
+}
+
+body[data-ambient] .mosaic__pause,
+body[data-ambient] .curso-mosaic__pause {
+  background: var(--glass);
+}
+
+/* Sin desenfoque, sube un poco la opacidad para conservar el contraste. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  body[data-ambient] {
+    --glass: color-mix(in srgb, var(--surface) 84%, transparent);
+    --glass-soft: color-mix(in srgb, var(--surface-2) 78%, transparent);
+  }
+
+  [data-theme="dark"] body[data-ambient] {
+    --glass: color-mix(in srgb, var(--surface) 76%, transparent);
+    --glass-soft: color-mix(in srgb, var(--surface-2) 70%, transparent);
+  }
+}
